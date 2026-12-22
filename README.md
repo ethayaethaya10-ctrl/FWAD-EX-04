@@ -207,6 +207,7 @@ PROGRAM
 ~~~~
 
 OUTPUT
+<img width="1355" height="1160" alt="image" src="https://github.com/user-attachments/assets/21185b9d-78a5-407c-9e43-cf37f9ff2496" />
 
 RESULT
 
